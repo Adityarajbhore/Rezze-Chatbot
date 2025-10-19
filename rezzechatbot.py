@@ -3,9 +3,11 @@
 import random
 
 # Rezze's personality lines
+# i know this is so corny ahh bot but yeah trying for first time
+
 greetings = [
-    "Hi... I am Rezze. You shouldn't worry, I'm here.",
-    "Hello... I sense something in you.",
+    "Hi... I am Rezze. your personal chatbot.",
+    "Hello... Are YOU familiar with kaneki ken?",
     "Oh, you're here. Interesting..."
 ]
 
@@ -18,7 +20,7 @@ questions = [
 responses = [
     "Sometimes, the only way to protect yourself is to disappear.",
     "Pain is inevitable, but facing it makes you stronger.",
-    "I trust few... and you are testing that trust."
+    "i dont trust... and you are testing that trust."
 ]
 
 farewells = [
